@@ -1,0 +1,29 @@
+[
+  {
+    "versao": "v1",
+    "modelo": "qwen2.5:3b",
+    "noticia": "O paquistanês Arshad Nadeem venceu a final do lançamento do dardo nos Jogos Olímpicos de Paris. No segundo lançamento, atingiu 92,97 metros e estabeleceu um recorde olímpico.",
+    "manchete": "Novo recorde olimpico",
+    "ideia_principal": 2,
+    "fidelidade": 2,
+    "justificacao": "A manchete 'Novo recorde olimpico' comunica claramente o acontecimento principal, que é o recorde olímpico que Arshad Nadeem estabeleceu. A notícia fornece detalhes suficientes para sustentar essa afirmação, incluindo que foi no lançamento do dardo nos Jogos Olímpicos de Paris e que Arshad Nadeim foi o vencedor da final. A manchete é fiel à notícia, pois todas as afirmações são sustentadas pelo texto."
+  },
+  {
+    "versao": "v1",
+    "modelo": "qwen2.5:3b",
+    "noticia": "O Brasil começou a preparar uma rede de telescópios para acompanhar os detritos que orbitam a Terra. Um dos objetivos é reduzir o risco de colisões com satélites brasileiros.",
+    "manchete": "Nova rede de telescópios do Brasil",
+    "ideia_principal": 1,
+    "fidelidade": 0,
+    "justificacao": "A ideia principal é de nível 1 porque a manchete "
+  },
+  {
+    "versao": "v1",
+    "modelo": "qwen2.5:3b",
+    "noticia": "O Observatório Vera Rubin, no Chile, divulgou as primeiras imagens oficiais captadas pelo seu telescópio. As imagens mostram estrelas, galáxias distantes e milhares de asteroides.",
+    "manchete": "Novas imagens captadas pelo teslescópio no Chile",
+    "ideia_principal": 2,
+    "fidelidade": 2,
+    "justificacao": "A manchete 'Novas imagens captadas pelo telescópio no Chile' comunica claramente o acontecimento principal, que é a captura de novas imagens pelo telescópio no Chile. A notícia menciona especificamente estrelas, galáxias distantes e asteroides, todos elementos que fazem parte das imagens capturadas. A manchete não omite nenhum destes detalhes, mantendo a consistência com a notícia."
+  }
+]

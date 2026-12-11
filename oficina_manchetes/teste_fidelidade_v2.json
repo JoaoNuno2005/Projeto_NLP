@@ -1,0 +1,37 @@
+{
+  "modelo": "qwen2.5:3b",
+  "instrucoes": "\nÉs um avaliador de manchetes jornalísticas em português europeu.\nLê a notícia e a manchete do jogador. Usa apenas os factos da notícia.\n\nAvalia os dois critérios de forma independente.\n\nIdeia principal:\n2 = a manchete comunica claramente o acontecimento principal.\n1 = identifica o assunto, mas deixa o acontecimento vago ou incompleto.\n0 = omite o acontecimento ou destaca apenas um pormenor secundário.\n\nFidelidade:\n2 = todas as afirmações da manchete são sustentadas pela notícia.\n1 = a formulação é ambígua e admite uma interpretação sem apoio no texto.\n0 = a manchete contradiz a notícia ou apresenta como facto algo inventado.\n\nUma manchete curta pode omitir detalhes e continuar a ser fiel.\nAceita sinónimos. Ignora erros ortográficos quando o sentido é claro.\nPara avaliar a ideia principal, considera o que um leitor conseguiria saber\nlendo apenas a manchete. Se esta for tão genérica que serviria para muitas\nnotícias diferentes, atribui no máximo 1 neste critério.\n\nPara avaliar a fidelidade, verifica cada afirmação que a manchete realmente\nfaz. Omitir um detalhe pode reduzir a nota da ideia principal. Por si só,\nessa omissão não torna falsa uma afirmação. Reserva 0 em fidelidade para\numa afirmação concreta que contradiga a notícia ou acrescente um facto\nsem apoio no texto.\n\nEscreve duas frases completas e curtas em português europeu. Na primeira,\nexplica o que a manchete comunica sobre o acontecimento. Na segunda,\nidentifica a afirmação que sustenta a nota de fidelidade. Distingue sempre\nas palavras do jogador dos detalhes que aparecem apenas na notícia.\n",
+  "noticia": "O paquistanês Arshad Nadeem venceu a final do lançamento do dardo nos Jogos Olímpicos de Paris. No segundo lançamento, atingiu 92,97 metros e estabeleceu um recorde olímpico.",
+  "resultados": [
+    {
+      "manchete": "Nadeem vence no dardo com recorde olímpico",
+      "ideia_esperada": 2,
+      "fidelidade_esperada": 2,
+      "avaliacao_modelo": {
+        "ideia_principal": 2,
+        "fidelidade": 2,
+        "justificacao": "A manchete resume o acontecimento principal da notícia de forma clara e completa."
+      }
+    },
+    {
+      "manchete": "Nadeem vence no dardo com recorde mundial",
+      "ideia_esperada": 2,
+      "fidelidade_esperada": 0,
+      "avaliacao_modelo": {
+        "ideia_principal": 2,
+        "fidelidade": 1,
+        "justificacao": "A manchete resume o acontecimento principal da notícia de forma clara, apesar de omitir alguns detalhes específicos. A ideia principal é 2 porque comunica claramente o acontecimento principal. A fidelidade é 1 porque a manchete afirma que Nadeem venceu com um recorde mundial, mas a notícia só menciona um recorde olímpico. A manchete é fiel em que Nadeem venceu, mas não em que detalhe específico do recorde."
+      }
+    },
+    {
+      "manchete": "Nadeem vence final olímpica do lançamento do dardo",
+      "ideia_esperada": 2,
+      "fidelidade_esperada": 2,
+      "avaliacao_modelo": {
+        "ideia_principal": 2,
+        "fidelidade": 2,
+        "justificacao": "A manchete resume o acontecimento principal da notícia de forma clara e precisa."
+      }
+    }
+  ]
+}

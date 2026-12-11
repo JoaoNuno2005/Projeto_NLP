@@ -1,0 +1,29 @@
+[
+  {
+    "versao": "v2",
+    "modelo": "qwen2.5:3b",
+    "noticia": "O paquistanês Arshad Nadeem venceu a final do lançamento do dardo nos Jogos Olímpicos de Paris. No segundo lançamento, atingiu 92,97 metros e estabeleceu um recorde olímpico.",
+    "manchete": "Novo recorde olimpico",
+    "ideia_principal": 2,
+    "fidelidade": 2,
+    "justificacao": "A manchete 'Novo recorde olimpico' comunica claramente o acontecimento principal, que é o recorde olímpico que Arshad Nadeem estabeleceu. A notícia fornece detalhes adicionais sobre o evento e o resultado, mas a manchete resume o essencial. A fidelidade é de 2, pois todas as afirmações da manchete estão sustentadas pela notícia. A manchete 'Novo recorde olimpico' é uma afirmação clara e precisa que é sustentada pela notícia."
+  },
+  {
+    "versao": "v2",
+    "modelo": "qwen2.5:3b",
+    "noticia": "O Brasil começou a preparar uma rede de telescópios para acompanhar os detritos que orbitam a Terra. Um dos objetivos é reduzir o risco de colisões com satélites brasileiros.",
+    "manchete": "Nova rede de telescópios do Brasil",
+    "ideia_principal": 1,
+    "fidelidade": 0,
+    "justificacao": "A manchete 'Nova rede de telescópios do Brasil' comunica que o Brasil está preparando uma nova rede de telescópios, mas deixa o assunto específico de acompanhar detritos orbitais vagamente. A notícia menciona um dos objetivos desta rede, mas a manchete não menciona este detalhe. A fidelidade é de 0 porque a manchete contradiz a notícia ao omitir o foco específico da rede de telescópios."
+  },
+  {
+    "versao": "v2",
+    "modelo": "qwen2.5:3b",
+    "noticia": "O Observatório Vera Rubin, no Chile, divulgou as primeiras imagens oficiais captadas pelo seu telescópio. As imagens mostram estrelas, galáxias distantes e milhares de asteroides.",
+    "manchete": "Novas imagens captadas pelo teslescópio no Chile",
+    "ideia_principal": 2,
+    "fidelidade": 2,
+    "justificacao": "A manchete captura o essencial da notícia sem omitir detalhes cruciais. Captura o que um leitor poderia entender ao ler apenas a manchete: novas imagens capturadas pelo telescópio no Chile. A nota de fidelidade é de 2 porque todas as afirmações da manchete estão sustentadas pela notícia. A manchete menciona as imagens capturadas, estrelas, galáxias distantes e asteroides, todos mencionados na notícia."
+  }
+]
