@@ -1,0 +1,70 @@
+{
+  "data": "2026-12-12T19:17:32+00:00",
+  "id_partida": "e7fc0ef87d044f5ca3a2853b2a98acfe",
+  "modelo": "qwen2.5:3b",
+  "versao_instrucoes": "v2",
+  "pontos_obtidos": 17,
+  "pontos_possiveis": 20,
+  "rondas": [
+    {
+      "ronda": 1,
+      "tema": "Desporto",
+      "fonte": "https://pt.wikinews.org/wiki/Atletas_do_Afeganist%C3%A3o_conseguem_chegar_a_T%C3%B3quio_e_v%C3%A3o_disputar_as_Paralimp%C3%ADadas",
+      "titulo_original": "Atletas do Afeganistão conseguem chegar a Tóquio e vão disputar as Paralimpíadas",
+      "texto_noticia": "O Comitê Paralímpico Internacional (IPC) informou que os dois atletas afegãos que se classificaram para os Jogos Paralímpicos chegaram a Tóquio neste sábado (28) e participarão das Olimpíadas. Com o apoio de organizações internacionais e governos de muitos países, Zakia Hudadadi e Hussein Rasuli evacuaram com sucesso o país que enfrenta o caos político e humanitário desde que o Talibã chegou ao poder.",
+      "manchete_jogador": "Atletas Paralímpicos conseguem participar nas olimpiadas apesar do pais",
+      "ideia_principal": 2,
+      "fidelidade": 2,
+      "justificacao": "A manchete comunica claramente o acontecimento principal, que é que dois atletas paralímpicos conseguiram participar nos Jogos Paralímpicos apesar do país onde viviam enfrentar um caos político e humanitário. A nota de fidelidade é de 2, pois todas as afirmações da manchete estão sustentadas pela notícia.",
+      "pontos": 4
+    },
+    {
+      "ronda": 2,
+      "tema": "Tecnologia",
+      "fonte": "https://pt.wikinews.org/wiki/Holanda_regulamenta_exporta%C3%A7%C3%A3o_de_semicondutores",
+      "titulo_original": "Holanda regulamenta exportação de semicondutores",
+      "texto_noticia": "A Holanda formalizou restrições às exportações de semicondutores para a China no último dia 8.",
+      "manchete_jogador": "Holanda restringe semicondutores vindos da China",
+      "ideia_principal": 2,
+      "fidelidade": 2,
+      "justificacao": "A manchete comunica claramente o acontecimento principal, que é a decisão da Holanda de restringir as exportações de semicondutores para a China. A nota de fidelidade é de 2, pois todas as afirmações da manchete estão sustentadas pela notícia.",
+      "pontos": 4
+    },
+    {
+      "ronda": 3,
+      "tema": "Tecnologia",
+      "fonte": "https://pt.wikinews.org/wiki/Cabo_submarino_de_fibra_%C3%B3ptica_Brasil-Europa_%C3%A9_inaugurado_em_Portugal",
+      "titulo_original": "Cabo submarino de fibra óptica Brasil-Europa é inaugurado em Portugal",
+      "texto_noticia": "Brasil e a Europa são ligados por um fibra óptica. O projeto foi financiado pelo Governo Federal e pela Comissão Europeia.",
+      "manchete_jogador": "Brasil e Europa estão ligados",
+      "ideia_principal": 1,
+      "fidelidade": 0,
+      "justificacao": "A manchete comunica que o Brasil e a Europa estão conectados, mas não detalha como ou por meio de qual projeto. A notícia menciona um fibra óptica financiado pelo Governo Federal e pela Comissão Europeia, o que não está explicitamente mencionado na manchete.",
+      "pontos": 1
+    },
+    {
+      "ronda": 4,
+      "tema": "Desporto",
+      "fonte": "https://pt.wikinews.org/wiki/Anselmo_Ramon_Faz_Hist%C3%B3ria_e_se_Torna_Maior_Artilheiro_do_CRB_no_S%C3%A9culo_XXI",
+      "titulo_original": "Anselmo Ramon Faz História e se Torna Maior Artilheiro do CRB no Século XXI",
+      "texto_noticia": "O atacante Anselmo Ramon, ex-Cruzeiro, fez história nesta quarta-feira (17) ao marcar um gol na vitória do CRB sobre o Botafogo-SP. Com esse gol, o camisa 9 alcançou a marca de 53 gols pelo clube, tornando-se o maior artilheiro do CRB no século XXI, segundo dados fornecidos pelo próprio clube.",
+      "manchete_jogador": "Anselmo Ramon torna-se o maior Artilheiro  do CRB",
+      "ideia_principal": 2,
+      "fidelidade": 2,
+      "justificacao": "A manchete captura o principal acontecimento da notícia de forma clara e precisa. Ela comunica que Anselmo Ramon tornou-se o maior artilheiro do CRB, o que é um fato específico e sustentado pela notícia. A manchete não omitiu nenhum detalhe essencial, mantendo a fidelidade à notícia.",
+      "pontos": 4
+    },
+    {
+      "ronda": 5,
+      "tema": "Ciência",
+      "fonte": "https://pt.wikinews.org/wiki/Deli_tem_temperatura_recorde_de_mais_de_52%C2%B0C",
+      "titulo_original": "Deli tem temperatura recorde de mais de 52°C",
+      "texto_noticia": "Em meio a uma forte onda de calor, Deli viu ontem seus termômetros baterem mais de 52ºC. O bairro de Mungeshpur foi o mais atingido e teve 52,3ºC, mas \"outras partes de Deli não tiveram um desempenho muito melhor, com a temperatura máxima a ultrapassar os 50°C em Janakpuri e a 46,8°C na estação de Safdarjung\", reportou o Hindustan Times.",
+      "manchete_jogador": "Deli teve temperaturas que ultrapassaram os 52ºC",
+      "ideia_principal": 2,
+      "fidelidade": 2,
+      "justificacao": "A manchete comunica claramente o acontecimento principal, que é que Deli teve temperaturas que ultrapassaram os 52ºC. Esta afirmação é sustentada pela notícia, que menciona especificamente os valores de temperatura em Deli. Não há detalhes adicionais que não estejam presentes na manchete.",
+      "pontos": 4
+    }
+  ]
+}
