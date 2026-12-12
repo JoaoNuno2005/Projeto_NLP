@@ -1,0 +1,62 @@
+{
+  "data": "2026-12-12T18:08:21+00:00",
+  "pontos_obtidos": 0,
+  "pontos_possiveis": 20,
+  "rondas": [
+    {
+      "ronda": 1,
+      "tema": "Tecnologia",
+      "fonte": "https://pt.wikinews.org/wiki/Brasil:_Google_anuncia_que_proibir%C3%A1_o_impulsionamento_e_a_veicula%C3%A7%C3%A3o_de_an%C3%BAncios_pol%C3%ADticos_em_suas_plataformas",
+      "texto_noticia": "Após o Tribunal Superior Eleitoral (TSE) publicar as Resoluções referentes às Eleições de 2024, um novo cenário se desenha marcado por uma decisão, do Google, que surpreendeu a todos. A gigante da tecnologia anunciou que proibirá o impulsionamento e a veiculação de anúncios políticos em suas plataformas a partir de maio deste ano. Esta mudança pode trazer impactos significativos para partidos, candidatos, eleitores e o próprio processo democrático.",
+      "manchete_jogador": "hashabshabshabsas",
+      "ideia_principal": 0,
+      "fidelidade": 0,
+      "justificacao": "A manchete não fornece informações claras sobre o acontecimento principal. Ela é muito genérica e não fornece detalhes sobre quem anunciou a decisão ou quais plataformas seriam afetadas. Portanto, não é possível identificar o acontecimento principal. Além disso, a manchete é completamente incoerente com a notícia, pois não menciona o Google ou a proibição de anúncios políticos. ",
+      "pontos": 0
+    },
+    {
+      "ronda": 2,
+      "tema": "Cinema",
+      "fonte": "https://pt.wikinews.org/wiki/Brasileira_Fernanda_Torres_ganha_Globo_de_Ouro,_25_anos_depois_da_m%C3%A3e",
+      "texto_noticia": "A atriz brasileira Fernanda Torres ganhou o Globo de Ouro de melhor atriz em filme de drama, neste domingo, 5, pelo papel desempenhado na obra \"Ainda estou aqui\", uma produção do Globoplay, com realização de Walter Salles.",
+      "manchete_jogador": "shdbhadbsadbhd",
+      "ideia_principal": 0,
+      "fidelidade": 0,
+      "justificacao": "A manchete fornecida é completamente vazia e não transmite nenhuma informação relevante sobre o acontecimento. Portanto, não há ideia principal ou fidelidade a avaliar. ",
+      "pontos": 0
+    },
+    {
+      "ronda": 3,
+      "tema": "Desporto",
+      "fonte": "https://pt.wikinews.org/wiki/Boyarsky_acredita_na_vit%C3%B3ria_do_Zenit_sobre_a_Lazio",
+      "texto_noticia": "O famoso artista Mikhail Boyarsky, que é torcedor do Zenit, compartilhou suas expectativas com o próximo confronto entre o clube de São Petersburgo e o Lazio na terceira rodada da fase de grupos da Champions League.",
+      "manchete_jogador": "sdasdasdasd",
+      "ideia_principal": 0,
+      "fidelidade": 0,
+      "justificacao": "A manchete não contém informações sobre o acontecimento, então não pode ser avaliada. A notícia também não fornece detalhes suficientes para avaliar a fidelidade da manchete.",
+      "pontos": 0
+    },
+    {
+      "ronda": 4,
+      "tema": "Ciência",
+      "fonte": "https://pt.wikinews.org/wiki/Paracetamol_deve_ser_usado_por_gestantes_com_grande_cautela,_indicam_novos_estudos",
+      "texto_noticia": "A Nature divulgou hoje uma Declaração de Consenso feita por cientistas, especialistas médicos e profissionais de saúde pública, na qual os estudiosos pedem que as gestantes usem o paracetamol com grande cautela. O pedido foi feito após estudos recentes sugerirem que o uso da droga no período pré-natal pode alterar o desenvolvimento fetal, aumentando os riscos de doenças nos sistemas reprodutor e urogenital e ligadas ao neurodesenvolvimento.",
+      "manchete_jogador": "sdjsnajdnsd",
+      "ideia_principal": 0,
+      "fidelidade": 0,
+      "justificacao": "A manchete 'sdjsnajdnsd' não transmite nenhuma informação relevante sobre o acontecimento. Portanto, não pode ser avaliada. Como a manchete é completamente incoerente, não há como avaliar a fidelidade. ",
+      "pontos": 0
+    },
+    {
+      "ronda": 5,
+      "tema": "Desporto",
+      "fonte": "https://pt.wikinews.org/wiki/Brasil_acompanha_tentativa_de_resgate_de_turista_brasileira_na_Indon%C3%A9sia",
+      "texto_noticia": "O Brasil, e principalmente a família, acompanha com expectativa a tentativa de resgate de uma turista brasileira na Indonésia. Equipes do Agência de Busca e Salvamento da Indonésia iniciaram hoje o terceiro dia do esforço de resgate Juliana Marins no Monte Rinjani (3.726 metros de altura), vulcão localizado na ilha de Lombok, a cerca de 1.200 km de distância de Jacarta. De acordo com informações recebidas pela equipe, ela teria caído de um penhasco que circunda a trilha junto à cratera do vulcão.",
+      "manchete_jogador": "bhdbfhbdfhbfhsdbf",
+      "ideia_principal": 0,
+      "fidelidade": 0,
+      "justificacao": "A manchete não fornece nenhuma informação relevante sobre o acontecimento. Ela é uma sequência de caracteres aleatória e não transmite nenhum conteúdo útil. Portanto, não há o que comunicar sobre o acontecimento principal. A manchete contradiz a notícia, pois não menciona a turista brasileira Juliana Marins ou o resgate no Monte Rinjani. ",
+      "pontos": 0
+    }
+  ]
+}
